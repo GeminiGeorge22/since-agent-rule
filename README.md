@@ -1,4 +1,6 @@
 # since-agent-rule
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-geminigeorge22-since-agent-rule-55ba92b9/badge.svg)](https://www.tensorblock.co/mcp/servers/github-geminigeorge22-since-agent-rule-55ba92b9)
+
 
 One line to add to your coding agent's instruction file (AGENTS.md, CLAUDE.md or a Cursor rule) so the agent checks what changed in a dependency before it adds, upgrades or writes code against it.
 
